@@ -1,0 +1,61 @@
+body{
+    margin: 0;
+    font-family: "open sans" ,sans-serif;
+    text-align: center;
+}
+  h1{
+    font-size: 3rem;
+    margin-top: 3rem;
+  }
+  .dice{
+    font-size: 7rem;
+    margin: 10px;
+    
+  }
+  button{
+    background-color: aqua;
+    color: white;
+    font-size: 1.5rem;
+    border-radius: 1rem;
+    cursor: pointer;
+  }
+   .roll-animation{
+    animation-name: roll;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+   }
+   @keyframes roll {
+    0%{
+      transform: rotate(0deg);
+    }
+    100%{
+      transform: rotate(360deg);
+    }
+   }
+  
+
+  button:hover{
+    background-color: rgb(123, 241, 20);
+  }
+  ul{
+    list-style: none;
+    padding: 0rem;
+    margin: 2rem auto;
+    max-width: 600px;
+    
+  }
+  li{
+    font-size: 1.5rem;
+    padding: 1rem;
+    background-color: antiquewhite;
+    border-radius: 5rem;
+    box-shadow: 2px 2px 6px black;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    
+  }
+  li span{
+    font-size:2.5rem;
+    margin-right:1rem;
+  }
